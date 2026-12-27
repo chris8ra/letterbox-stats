@@ -1,5 +1,5 @@
 """Build stats.json from your Letterboxd RSS feed (plus an optional diary.csv export)."""
-import csv, json, os, urllib.request
+import csv, json, os, re, urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import date
@@ -38,6 +38,7 @@ def from_rss(xml):
             "rating": float(rating) if rating else None,
             "rewatch": get("rewatch") == "Yes",
             "link": item.findtext("link"),
+             "poster": (re.search(r'<img src="([^"]+)"', item.findtext("description") or "") or [None, None])[1],
         })
     return out
 
