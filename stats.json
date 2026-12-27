@@ -1,0 +1,116 @@
+{
+ "year": 2026,
+ "this_year": 78,
+ "this_month": 11,
+ "logged": 78,
+ "rewatches": 19,
+ "average": 3.51,
+ "months": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  20,
+  18,
+  14,
+  15,
+  11
+ ],
+ "ratings": [
+  0,
+  3,
+  1,
+  4,
+  5,
+  11,
+  9,
+  14,
+  6,
+  9
+ ],
+ "recent": [
+  {
+   "title": "The Witch",
+   "year": "2015",
+   "watched": "2026-12-26",
+   "rating": 5.0,
+   "rewatch": true,
+   "link": "https://letterboxd.com/chriswilson/film/the-witch-2015/"
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "year": "2026",
+   "watched": "2026-12-26",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/the-further-mis-adventures-of-cliff-booth/"
+  },
+  {
+   "title": "Fatherland",
+   "year": "2026",
+   "watched": "2026-12-26",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/fatherland-2026/"
+  },
+  {
+   "title": "Deep Impact",
+   "year": "1998",
+   "watched": "2026-12-24",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/deep-impact/"
+  },
+  {
+   "title": "Dune: Part Three",
+   "year": "2026",
+   "watched": "2026-12-23",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/dune-part-three/"
+  },
+  {
+   "title": "Saltburn",
+   "year": "2023",
+   "watched": "2026-12-20",
+   "rating": null,
+   "rewatch": true,
+   "link": "https://letterboxd.com/chriswilson/film/saltburn/"
+  },
+  {
+   "title": "Ray Gunn",
+   "year": "2026",
+   "watched": "2026-12-20",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/ray-gunn/"
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "year": "2026",
+   "watched": "2026-12-19",
+   "rating": 1.0,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/avengers-doomsday/"
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": "2026",
+   "watched": "2026-12-06",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/the-hunger-games-sunrise-on-the-reaping/"
+  },
+  {
+   "title": "Tokyo Godfathers",
+   "year": "2003",
+   "watched": "2026-12-05",
+   "rating": 5.0,
+   "rewatch": true,
+   "link": "https://letterboxd.com/chriswilson/film/tokyo-godfathers/"
+  }
+ ]
+}
