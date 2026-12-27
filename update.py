@@ -38,7 +38,7 @@ def from_rss(xml):
             "rating": float(rating) if rating else None,
             "rewatch": get("rewatch") == "Yes",
             "link": item.findtext("link"),
-             "poster": (re.search(r'<img src="([^"]+)"', item.findtext("description") or "") or [None, None])[1],
+            "poster": (re.search(r'<img src="([^"]+)"', item.findtext("description") or "") or [None, None])[1],
         })
     return out
 
