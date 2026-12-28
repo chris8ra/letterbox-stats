@@ -1,5 +1,14 @@
 [
  {
+  "title": "The Truman Show",
+  "year": "1998",
+  "watched": "2026-12-27",
+  "rating": 5.0,
+  "rewatch": true,
+  "link": "https://letterboxd.com/chriswilson/film/the-truman-show/1/",
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/xx/io/jp/45/the-truman-show-0-600-0-900-crop.jpg?v=704ba393f7"
+ },
+ {
   "title": "The Witch",
   "year": "2015",
   "watched": "2026-12-26",

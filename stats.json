@@ -1,10 +1,10 @@
 {
  "year": 2026,
- "this_year": 78,
- "this_month": 11,
- "logged": 78,
- "rewatches": 19,
- "average": 3.51,
+ "this_year": 79,
+ "this_month": 12,
+ "logged": 79,
+ "rewatches": 20,
+ "average": 3.53,
  "months": [
   0,
   0,
@@ -17,7 +17,7 @@
   18,
   14,
   15,
-  11
+  12
  ],
  "ratings": [
   0,
@@ -29,9 +29,18 @@
   9,
   14,
   6,
-  9
+  10
  ],
  "recent": [
+  {
+   "title": "The Truman Show",
+   "year": "1998",
+   "watched": "2026-12-27",
+   "rating": 5.0,
+   "rewatch": true,
+   "link": "https://letterboxd.com/chriswilson/film/the-truman-show/1/",
+   "poster": "https://a.ltrbxd.com/resized/sm/upload/xx/io/jp/45/the-truman-show-0-600-0-900-crop.jpg?v=704ba393f7"
+  },
   {
    "title": "The Witch",
    "year": "2015",
@@ -112,15 +121,6 @@
    "rewatch": false,
    "link": "https://letterboxd.com/chriswilson/film/the-hunger-games-sunrise-on-the-reaping/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76"
-  },
-  {
-   "title": "Tokyo Godfathers",
-   "year": "2003",
-   "watched": "2026-12-05",
-   "rating": 5.0,
-   "rewatch": true,
-   "link": "https://letterboxd.com/chriswilson/film/tokyo-godfathers/",
-   "poster": "https://a.ltrbxd.com/resized/sm/upload/zl/no/np/nn/aY1q9dTGC8u8TUsAgnpJHsdAdJZ-0-600-0-900-crop.jpg?v=6bf4242f8d"
   }
  ]
 }
