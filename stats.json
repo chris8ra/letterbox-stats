@@ -1,8 +1,8 @@
 {
  "year": 2026,
- "this_year": 79,
- "this_month": 12,
- "logged": 79,
+ "this_year": 80,
+ "this_month": 13,
+ "logged": 80,
  "rewatches": 20,
  "average": 3.53,
  "months": [
@@ -17,7 +17,7 @@
   18,
   14,
   15,
-  12
+  13
  ],
  "ratings": [
   0,
@@ -32,6 +32,15 @@
   10
  ],
  "recent": [
+  {
+   "title": "Jumanji: Open World",
+   "year": "2026",
+   "watched": "2026-12-28",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/jumanji-open-world/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/2/0/5/1145205-jumanji-open-world-0-600-0-900-crop.jpg?v=af212eb3b5"
+  },
   {
    "title": "The Truman Show",
    "year": "1998",
@@ -112,15 +121,6 @@
    "rewatch": false,
    "link": "https://letterboxd.com/chriswilson/film/avengers-doomsday/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
-  },
-  {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "year": "2026",
-   "watched": "2026-12-06",
-   "rating": null,
-   "rewatch": false,
-   "link": "https://letterboxd.com/chriswilson/film/the-hunger-games-sunrise-on-the-reaping/",
-   "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76"
   }
  ]
 }
