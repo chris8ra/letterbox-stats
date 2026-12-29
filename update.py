@@ -1,5 +1,5 @@
 """Build stats.json from your Letterboxd RSS feed (plus an optional diary.csv export)."""
-import csv, json, os, re, urllib.request
+import csv, html, json, os, re, urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import date
@@ -25,7 +25,13 @@ def from_csv(path="diary.csv"):
             "link": r["Letterboxd URI"],
         } for r in csv.DictReader(f)]
 
-
+def review_text(item):
+    if "letterboxd-review-" not in (item.findtext("guid") or ""):
+        return None
+    paragraphs = re.findall(r"<p>(.*?)</p>", item.findtext("description") or "", re.S)
+    clean = [html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", "\n", p))).strip() for p in paragraphs]
+    return "\n\n".join(p for p in clean if p and "may contain spoilers" not in p) or None
+    
 def from_rss(xml):
     out = []
     for item in ET.fromstring(xml).iter("item"):
@@ -39,6 +45,8 @@ def from_rss(xml):
             "rating": float(rating) if rating else None,
             "rewatch": get("rewatch") == "Yes",
             "link": item.findtext("link"),
+                        "review": review_text(item),
+            "spoiler": "may contain spoilers" in (item.findtext("description") or ""),
             "poster": (re.search(r'<img src="([^"]+)"', item.findtext("description") or "") or [None, None])[1],
         })
     return out
@@ -62,6 +70,7 @@ def stats(entries, today):
         "average": round(sum(rated) / len(rated), 2) if rated else None,
         "months": [months[m] for m in range(1, 13)],
         "ratings": [spread[n / 2] for n in range(1, 11)],
+         "review": next((e for e in entries if e.get("review")), None),
         "recent": entries[:10],
     }
 
