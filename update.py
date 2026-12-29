@@ -6,6 +6,7 @@ from datetime import date
 
 USER = "chriswilson"  # <- change this
 NS = {"lb": "https://letterboxd.com"}
+START = "2027-01-01"  # stats count from this date
 
 
 def key(e):
@@ -44,6 +45,8 @@ def from_rss(xml):
 
 
 def stats(entries, today):
+    if today.isoformat() >= START:
+        entries = [e for e in entries if e["watched"] >= START]
     entries = sorted(entries, key=lambda e: e["watched"], reverse=True)
     this_year = [e for e in entries if e["watched"].startswith(str(today.year))]
     month = today.strftime("%Y-%m")
