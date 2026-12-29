@@ -1,10 +1,10 @@
 {
  "year": 2026,
- "this_year": 80,
- "this_month": 13,
- "logged": 80,
- "rewatches": 20,
- "average": 3.53,
+ "this_year": 79,
+ "this_month": 12,
+ "logged": 79,
+ "rewatches": 19,
+ "average": 3.51,
  "months": [
   0,
   0,
@@ -17,7 +17,7 @@
   18,
   14,
   15,
-  13
+  12
  ],
  "ratings": [
   0,
@@ -29,7 +29,7 @@
   9,
   14,
   6,
-  10
+  9
  ],
  "recent": [
   {
@@ -112,6 +112,15 @@
    "rewatch": false,
    "link": "https://letterboxd.com/chriswilson/film/avengers-doomsday/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": "2026",
+   "watched": "2026-12-06",
+   "rating": null,
+   "rewatch": false,
+   "link": "https://letterboxd.com/chriswilson/film/the-hunger-games-sunrise-on-the-reaping/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76"
   }
  ]
 }
