@@ -14,7 +14,8 @@ def key(e):
 
 
 def from_csv(path="diary.csv"):
-        if os.path.exists(path) and date.today().isoformat() < START:
+          if today.isoformat() >= START:
+        entries = [e for e in entries if e["watched"] >= START]
         return []
     with open(path, encoding="utf-8-sig", newline="") as f:
         return [{
