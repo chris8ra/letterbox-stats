@@ -14,7 +14,7 @@ def key(e):
 
 
 def from_csv(path="diary.csv"):
-    if not os.path.exists(path):
+        if os.path.exists(path) and date.today().isoformat() < START:
         return []
     with open(path, encoding="utf-8-sig", newline="") as f:
         return [{
